@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Um pouco sobre mim: estudos, hobbies, curiosidades e objetivos.">
+  <title>Meu Mundo | Izabelle</title>
+  <style>
+    :root {
+      --navy: #071a35;
+      --blue: #102a52;
+      --mid-blue: #173e75;
+      --light-blue: #83baff;
+      --pale: #eaf3ff;
+      --white: #ffffff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #102a52, #1d4e89);
+      text-align: center;
+      padding: 58px 20px 48px;
+    }
+    .avatar {
+      width: 145px; height: 145px; margin: 0 auto 18px;
+      border-radius: 50%; border: 4px solid var(--light-blue);
+      background: #dceafa; display: grid; place-items: center;
+      font-size: 76px; box-shadow: 0 8px 25px #00142e80;
+    }
+    header h1 { color: var(--light-blue); font-size: clamp(2rem, 6vw, 2.8rem); }
+    header p { margin-top: 8px; }
+    nav {
+      background: var(--mid-blue); padding: 14px 12px;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px;
+      position: sticky; top: 0; z-index: 5;
+    }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover, nav a:focus { color: var(--light-blue); }
+    main { padding: 12px 16px 30px; }
+    section {
+      background: var(--blue); border: 1px solid #28558c;
+      max-width: 950px; margin: 24px auto; padding: 28px;
+      border-radius: 16px; scroll-margin-top: 78px;
+    }
+    h2 { color: var(--light-blue); margin-bottom: 14px; font-size: 1.55rem; }
+    h3 { margin: 18px 0 8px; color: #d6e9ff; }
+    p + p { margin-top: 12px; }
+    ul { padding-left: 23px; }
+    .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px; margin-top: 18px;
+    }
+    .card {
+      background: #173e75; border: 1px solid #477db8;
+      border-radius: 12px; padding: 16px;
+    }
+    .card strong { color: #b9dcff; display: block; margin-bottom: 4px; }
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px; margin-top: 18px;
+    }
+    .gallery figure {
+      overflow: hidden; border-radius: 12px; background: #173e75;
+      border: 1px solid #477db8;
+    }
+    .gallery img { width: 100%; height: 155px; object-fit: cover; display: block; }
+    .gallery figcaption { text-align: center; padding: 9px; }
+    .note {
+      background: #dceafa; color: #102a52; padding: 14px 16px;
+      border-radius: 10px; margin-top: 16px;
+    }
+    footer { background: var(--blue); text-align: center; padding: 25px 16px; }
+    @media (max-width: 600px) {
+      header { padding-top: 40px; }
+      section { padding: 21px; margin: 17px auto; }
+      nav { gap: 7px 14px; }
+      nav a { font-size: .92rem; }
+    }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <div class="avatar" role="img" aria-label="Avatar ilustrado de estudante de tecnologia">👩🏻‍💻</div>
+    <h1>Olá! Eu sou a Izabelle!</h1>
+    <p>Seja bem-vindo(a) ao meu mundo! 💙</p>
+    <p>Sonhe. Aprenda. Conquiste.</p>
+  </header>
+
+  <nav aria-label="Menu principal">
+    <a href="#sobre">Sobre mim</a>
+    <a href="#estudos">Estudos</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#curiosidades">Curiosidades</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#objetivos">Objetivos</a>
+  </nav>
+
+  <main>
+    <section id="sobre">
+      <h2>Quem sou eu?</h2>
+      <p>Sou uma estudante curiosa, comunicativa e determinada. Gosto de aprender coisas novas, conhecer diferentes assuntos e desenvolver minhas habilidades.</p>
+      <p>Acredito que cada experiência é uma oportunidade de aprender, descobrir novas possibilidades e evoluir.</p>
+    </section>
+
+    <section id="estudos">
+      <h2>Minha trajetória acadêmica 🎓</h2>
+      <p>Atualmente estudo Ensino Médio Técnico em Informática e tenho interesse pela área de tecnologia e programação.</p>
+      <h3>Meus cursos e aprendizados</h3>
+      <ul>
+        <li>Informática Básica</li>
+        <li>Fundamentos de Tecnologia da Informação</li>
+        <li>Hardware e Software</li>
+        <li>Introdução à Inteligência Artificial</li>
+        <li>Libras</li>
+        <li>Espanhol (em andamento)</li>
+        <li>Criação de páginas com HTML</li>
+      </ul>
+    </section>
+
+    <section id="hobbies">
+      <h2>Meus hobbies e interesses ⭐</h2>
+      <div class="cards">
+        <div class="card"><strong>💻 Tecnologia</strong>Programação, informática e novidades digitais.</div>
+        <div class="card"><strong>🐾 Animais</strong>Gosto de animais e de aprender sobre eles.</div>
+        <div class="card"><strong>🚗 Carros</strong>Tenho interesse por carros, motores, som e desempenho.</div>
+        <div class="card"><strong>🎬 Entretenimento</strong>Séries, doramas e histórias interessantes.</div>
+        <div class="card"><strong>⚽ Futebol</strong>Torço para o Corinthians.</div>
+        <div class="card"><strong>🎨 Criatividade</strong>Gosto de trabalhos manuais e projetos criativos.</div>
+      </div>
+    </section>
+
+    <section id="curiosidades">
+      <h2>Algumas curiosidades sobre mim 💙</h2>
+      <ul>
+        <li>Minha cor favorita é azul.</li>
+        <li>Tenho interesse em aprender programação, incluindo Python.</li>
+        <li>Gosto de conhecer idiomas e culturas diferentes.</li>
+        <li>Valorizo a amizade, a comunicação e o trabalho em equipe.</li>
+        <li>Gosto de criar coisas com minhas próprias mãos.</li>
+      </ul>
+      <div class="note"><strong>Uma frase que me representa:</strong> sempre existe algo novo para aprender e uma nova oportunidade para crescer.</div>
+    </section>
+
+    <section id="galeria">
+      <h2>Minha galeria de interesses 📸</h2>
+      <p>Algumas imagens que representam assuntos de que gosto. As imagens são ilustrativas e precisam de internet para carregar.</p>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=700&q=80" alt="Gato olhando para a câmera">
+          <figcaption>Animais 🐾</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" alt="Carro em destaque">
+          <figcaption>Carros 🚗</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Placa eletrônica e tecnologia">
+          <figcaption>Tecnologia 💻</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80" alt="Campo de futebol">
+          <figcaption>Futebol ⚽</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="Cidade iluminada">
+          <figcaption>Novas experiências 🌎</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=80" alt="Céu estrelado">
+          <figcaption>Criatividade ✨</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="objetivos">
+      <h2>Meus sonhos e objetivos 🚀</h2>
+      <p>Quero continuar aprendendo, principalmente na área da tecnologia. Tenho interesse em programação, desenvolvimento de sites e novas ferramentas digitais.</p>
+      <p>Meu objetivo é desenvolver minhas habilidades, conquistar novas oportunidades e construir um futuro profissional do qual eu possa me orgulhar.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito por Izabelle 💙</p>
+    <p>Projeto escolar de HTML e CSS | 2026</p>
+    <p><a href="#inicio" style="color:#b9dcff">Voltar ao início ↑</a></p>
+  </footer>
+</body>
+</html>
